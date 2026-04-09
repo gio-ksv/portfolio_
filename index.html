@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giovanni Kuassivi | Portfolio</title>
+    <meta name="description" content="Portfolio de Giovanni Kuassivi - Développeur Full-Stack passionné par la création d'applications web modernes.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Remix Icons for social/UI icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">G<span>.</span>K</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="reveal">Bonjour, je suis</h2>
+                    <h1 class="reveal">Giovanni <span>Kuassivi</span></h1>
+                    <p class="reveal">Développeur Full-Stack spécialisé dans l'écosystème Node.js et les interfaces modernes.</p>
+                    <div class="hero-btns reveal">
+                        <a href="#contact" class="btn btn-primary">Me contacter</a>
+                        <a href="https://www.linkedin.com/in/giovanni-kuassivi/" target="_blank" class="btn btn-outline">
+                            <i class="ri-linkedin-box-fill"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <div class="image-wrapper">
+                        <!-- L'image de l'utilisateur sera placée ici -->
+                        <img src="profile.jpg" alt="Giovanni Kuassivi" id="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="ri-code-s-slash-line"></i>
+                    <h3>Passion</h3>
+                    <p>Déterminé à concevoir des solutions élégantes et performantes pour répondre à des problématiques complexes en utilisant les dernières technologies web.</p>
+                </div>
+                <div class="about-card">
+                    <i class="ri-terminal-box-line"></i>
+                    <h3>Technologie</h3>
+                    <p>Expertise croissante en JavaScript (Node.js, Express) et gestion de bases de données (MongoDB, SQL) pour des applications robustes.</p>
+                </div>
+                <div class="about-card">
+                    <i class="ri-rocket-2-line"></i>
+                    <h3>Expérience</h3>
+                    <p>Développement d'APIs REST, gestion d'authentification et de rôles, et déploiement d'applications full-stack modernes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-info">
+                        <h3>Stock Manager API</h3>
+                        <p>Système complet de gestion de stock avec authentification JWT, rôles (Admin/Manager/User) et suivi en temps réel des inventaires.</p>
+                        <div class="tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Vous pouvez ajouter d'autres projets ici -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Compétences</h2>
+            <div class="skills-flex">
+                <div class="skill-item">
+                    <span class="skill-name">Frontend</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Backend (Node.js)</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Database</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Git / CI/CD</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="container">
+            <h2 class="section-title">Restons Connectés</h2>
+            <p>Disponible pour de nouvelles opportunités ou collaborations.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/giovanni-kuassivi/" target="_blank"><i class="ri-linkedin-fill"></i></a>
+                <a href="#"><i class="ri-github-fill"></i></a>
+                <a href="mailto:contact@giovanni.com"><i class="ri-mail-line"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Giovanni Kuassivi. Fait avec passion.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple reveal animation on scroll
+        window.addEventListener('scroll', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(reveal => {
+                const windowHeight = window.innerHeight;
+                const revealTop = reveal.getBoundingClientRect().top;
+                const revealPoint = 150;
+                if (revealTop < windowHeight - revealPoint) {
+                    reveal.classList.add('active');
+                }
+            });
+        });
+        
+        // Dynamic scrolling for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
